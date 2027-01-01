@@ -1,4 +1,8 @@
 import cloudsImg from './assets/perfect-day.svg';
+import tempImg from './assets/temp.svg';
+import pressureImg from './assets/pressure.svg';
+import humidityImg from './assets/humidity.svg';
+import windImg from './assets/wind.svg';
 import { useState } from "react"
 const App =()=> {
   const [city, setCity] = useState('')
@@ -86,22 +90,22 @@ const App =()=> {
           <p  className="mr-auto font-bold">Weather info</p>
         <div className="weather-info grid grid-cols-2">
           <div className="sunset flex gap-2">
-            <img src="src/assets/temp.svg" alt="sunset time" className="w-8"/>
+            <img src={tempImg} alt="sunset time" className="w-8"/>
             <p><span>{nextTime}</span><br />
             <span>{nextEvent}</span></p>
           </div>
           <div className="humidity flex gap-2">
-            <img src="src/assets/humidity.svg" alt="humidity" className="w-8"/>
+            <img src={humidityImg} alt="humidity" className="w-8"/>
             <p><span>{humidity}</span><br />
             <span>Humidity</span></p>
           </div>
           <div className="wind flex gap-2">
-            <img src="src/assets/wind.svg" alt="wind" className="w-8"/>
+            <img src={windImg} alt="wind" className="w-8"/>
             <p><span>{windSpeed}</span><br />
             <span>Wind</span></p>
           </div>
           <div className="pressure flex gap-2">
-            <img src="src/assets/pressure.svg" alt="pressure" className="w-8"/>
+            <img src={pressureImg} alt="pressure" className="w-8"/>
             <p>
               <span>{pressure}</span><br />
             <span>Pressure</span>
