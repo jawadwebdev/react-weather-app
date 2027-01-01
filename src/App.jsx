@@ -65,7 +65,7 @@ const App =()=> {
       <div className="weather-box bg-yellow-100 p-10 rounded-xl mt-50 flex flex-col items-center gap-5 shadow-2xl">
 
         <p className="font-bold text-2xl">React Weather App</p>
-        {state === 'query' ? (<><img src="src/assets/perfect-day.svg" alt="clouds" className="w-40 mb-5"/>
+        {state === 'query' ? (<><img src={`${import.meta.env.BASE_URL}perfect-day.svg`} alt="clouds" className="w-40 mb-5"/>
         <p className="font-bold">Find weather of your city</p>
         <div className="search-box border-1">
           <input placeholder="City"type="text" name="weather-query" id="weather-query" className="px-1 focus:outline-none" onChange={e => setCity(e.target.value)}/>
